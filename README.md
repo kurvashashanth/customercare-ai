@@ -43,11 +43,3 @@ CustomerCare AI is an intelligent customer support platform designed to automate
 ## 🎯 Expected Outcome
 
 A smart customer support application that can understand customer queries, analyze sentiment, and provide relevant AI-generated responses while reducing repetitive support work.
-
-## 📌 Project Status
-
-🚧 Planned — Development will begin soon.
-
----
-
-**Developed as part of an AI & Data Science Project Portfolio.**
